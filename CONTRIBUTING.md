@@ -64,4 +64,4 @@ Inclua:
 
 ## Licença
 
-Contribuições entram sob AGPL-3.0-only.
+Contribuições entram sob a licença MIT.
