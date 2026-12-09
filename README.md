@@ -1,6 +1,6 @@
 # dados-publicos-mcp
 
-[![License: AGPL-3.0-only](https://img.shields.io/badge/License-AGPL--3.0--only-blue.svg)](./LICENSE)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 [![Runtime: Bun](https://img.shields.io/badge/runtime-Bun-black.svg)](https://bun.sh)
 [![MCP: stdio](https://img.shields.io/badge/MCP-stdio-green.svg)](https://modelcontextprotocol.io)
 
@@ -154,4 +154,4 @@ Veja [CONTRIBUTING.md](./CONTRIBUTING.md).
 
 ## Licença
 
-AGPL-3.0-only.
+MIT. Veja [LICENSE](./LICENSE).

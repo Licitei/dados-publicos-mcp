@@ -45,7 +45,7 @@
     "type": "git",
     "url": "git+https://github.com/Licitei/dados-publicos-mcp.git"
   },
-  "license": "AGPL-3.0-only",
+  "license": "MIT",
   "files": [
     "src",
     "README.md",

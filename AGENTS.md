@@ -1,6 +1,6 @@
 # AGENTS.md — dados-publicos-mcp
 
-MCP server (AGPL-3.0, **Bun + TypeScript + Effect v4**) that indexes Brazilian public data **locally** and serves
+MCP server (MIT, **Bun + TypeScript + Effect v4**) that indexes Brazilian public data **locally** and serves
 it to MCP clients over stdio. Public data only — zero secrets, zero API keys, nothing the user asks leaves the machine.
 
 ## Map
@@ -89,4 +89,4 @@ The DuckDB `fts` extension downloads once into the shared data dir.
 ## Pointers
 
 `CONTEXT.md` (vocabulary). No `utils/`/`helpers/`/`common/` folders: a folder is named for its capability (`duck`, `search`, `csv`, `http`).
-Published artifacts: `src/` + `README.md` + `LICENSE` (AGPL-3.0-only).
+Published artifacts: `src/` + `README.md` + `LICENSE` (MIT).
